@@ -1,17 +1,8 @@
 # Computer-Networking-Lab2
 computer-Networking Lab 2- DNS Client Server Program using Python
-# Computer Networking Lab – 2
-
-## DNS Client-Server Program Using Python
 
 ### Aim
-To implement a Domain Name System (DNS) using TCP socket programming in Python to convert a domain name into its corresponding IP address.
-
-### Technologies Used
-- Python 3
-- Socket Programming
-- TCP Protocol
-- Visual Studio Code
+To implement a Domain Name System (DNS) using TCP socket programming in Python to convert a domain name into its corresponding IP address
 
 ### Files Included
 - `Lab2Server.py` – DNS Server program.
